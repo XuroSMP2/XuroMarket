@@ -22,3 +22,25 @@ h2:before,h1.t:before{background:linear-gradient(180deg,#ffe28a,#d9a21e)!importa
 .layer{border-top:3px solid rgba(217,162,30,.4)!important}
 ::selection{background:#ffc83d;color:#2a1240}
 button[data-ip],.hero button:not(.btn2),.world .hero button:not(.btn2),button.primary,.cta{background:linear-gradient(180deg,#ffe28a,#e0a21c)!important;color:#2a1240!important;border:2px solid #fff3c4!important;box-shadow:0 5px 0 #8a5a0c,0 0 22px rgba(255,200,61,.35)!important;font-weight:800}
+/* ---- Gold + Galaxie auf allen Flaechen ---- */
+.sec,.card,nav,.tool,details,.tip,.slist,.adv,.mc,.ov,.out,.pr{background:linear-gradient(180deg,rgba(58,18,92,.9),rgba(24,7,42,.93))!important;border:1px solid rgba(255,200,61,.5)!important;box-shadow:inset 0 1px 0 rgba(255,226,138,.28),0 0 26px rgba(150,50,240,.22)!important}
+a.card:hover,.card:hover{border-color:#ffd36a!important;box-shadow:0 0 22px rgba(255,200,61,.3),0 0 34px rgba(177,75,255,.35)!important}
+th{background:linear-gradient(180deg,#4a1a78,#33104f)!important;color:#ffe28a!important;border-bottom:2px solid #d9a21e!important}
+td{border-color:rgba(255,200,61,.14)!important}
+code{background:#2a0b48!important;color:#ffe28a!important;border:1px solid rgba(255,200,61,.45)!important}
+header .hl.act,nav a.act,nav a.on,nav a[aria-current]{background:linear-gradient(180deg,rgba(255,200,61,.3),rgba(177,75,255,.18))!important;border-color:rgba(255,211,106,.8)!important;color:#fff!important}
+nav a.act,nav a.on,nav a[aria-current]{border-left-color:#ffc83d!important}
+nav a:hover,header .hl:hover{color:#ffe28a!important}
+input,select,textarea,header input{border:1px solid rgba(255,200,61,.5)!important;background:#14051f!important}
+input:focus,select:focus,textarea:focus{outline:2px solid #ffc83d!important}
+hr{border-color:rgba(255,200,61,.3)}
+a{color:#ffd36a}a:hover{color:#fff!important}
+body:before{content:"";position:fixed;inset:-10% -10% auto auto;width:78vmax;height:46vmax;z-index:-1;pointer-events:none;border-radius:50%;
+ border:3px solid rgba(255,200,61,.16);box-shadow:0 0 60px rgba(255,200,61,.14),inset 0 0 90px rgba(150,40,255,.18);transform:rotate(-14deg) translate(18%,-22%);filter:blur(1px)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60vmax 40vmax at 70% 20%,rgba(150,40,255,.30),transparent 70%),radial-gradient(40vmax 30vmax at 20% 80%,rgba(255,190,50,.09),transparent 70%)}
+.hero,.hero.wk{background:none!important}
+footer{border-top:2px solid rgba(255,200,61,.35)!important}
+.dl a,.mods li,.idx li,.steps li,.faq details{border:1px solid rgba(255,200,61,.5)!important;background:linear-gradient(180deg,rgba(58,18,92,.85),rgba(24,7,42,.9))!important;box-shadow:inset 0 1px 0 rgba(255,226,138,.25)!important}
+.dl a:hover{border-color:#ffd36a!important;box-shadow:0 0 24px rgba(255,200,61,.3)!important}
+h1 em,h2 em,.hero h1 em{background:linear-gradient(180deg,#f07bff,#a030f0 70%,#6a1fc8)!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;font-style:inherit}
+.dl a .k{color:#ffe28a!important}
