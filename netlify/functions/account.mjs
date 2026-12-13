@@ -1,4 +1,4 @@
-// XuroMarket Konto: Verknüpfung mit dem Minecraft-Account (/verify <Code>) und privates Inventar.
+// SquizyyMarket Konto: Verknüpfung mit dem Minecraft-Account (/verify <Code>) und privates Inventar.
 //
 // Ablauf:
 //  1. Browser: POST /api/auth/start      -> 6-stelliger Code + geheimer Cookie (xm_pending)

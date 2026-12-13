@@ -26,7 +26,7 @@
 .xmas body.world footer{background:linear-gradient(180deg,rgba(8,3,19,.2),#080313 70%)!important}
 .xmas #app{background:rgba(10,3,26,.72);max-width:1240px;margin:0 auto;padding:18px 20px;min-height:60vh}
 .xmas .bn,.xmas .warn{padding-top:30px}
-.xmas body.world footer:before{content:"Frohe Weihnachten vom XuroSMP-Team"!important;color:#ffd24a!important}
+.xmas body.world footer:before{content:"Frohe Weihnachten vom SquizyySMP-Team"!important;color:#ffd24a!important}
 /* Weihnachtsmütze am Logo */
 .xmas .logo{position:relative}
 .xmas .logo:after,.xmas h1.mark:after{content:"";position:absolute;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 54'%3E%3Cpath d='M7 40C8 22 20 8 36 8c9 0 17 5 21 15 2 6 2 12 1 17z' fill='%23e63946'/%3E%3Cpath d='M36 8c10 0 18 7 22 32H42C44 27 42 16 36 8z' fill='%23a3122a' opacity='.55'/%3E%3Cpath d='M12 24c4-9 11-13 19-14' stroke='%23ff8a97' stroke-width='3' fill='none' stroke-linecap='round' opacity='.7'/%3E%3Crect x='2' y='35' width='60' height='13' rx='6.5' fill='%23fff'/%3E%3Crect x='2' y='42' width='60' height='6' rx='3' fill='%23ddd0f2'/%3E%3Ccircle cx='55' cy='11' r='7.5' fill='%23fff'/%3E%3Ccircle cx='57' cy='13' r='4.5' fill='%23ddd0f2'/%3E%3C/svg%3E") no-repeat center/contain;filter:drop-shadow(0 2px 3px rgba(0,0,0,.45))}

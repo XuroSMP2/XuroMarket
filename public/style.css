@@ -115,7 +115,7 @@ footer{color:#956fb8;text-align:left;max-width:1200px;margin:0 auto;border-top:1
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* Gleiche Optik wie die XuroSMP-Seite: Schacht-Blau, Pixel-Schrift, kantige Buttons */
+/* Gleiche Optik wie die SquizyySMP-Seite: Schacht-Blau, Pixel-Schrift, kantige Buttons */
 :root,:root:not([data-theme=dark]){--bg:#140520;--s1:#2a0a46;--s2:#3a0f60;--bd:#6926a6}
 body{background-color:#140520;background-image:linear-gradient(45deg,rgba(255,255,255,.03) 25%,transparent 25% 75%,rgba(255,255,255,.03) 75%),linear-gradient(45deg,rgba(255,255,255,.03) 25%,transparent 25% 75%,rgba(255,255,255,.03) 75%),radial-gradient(900px 520px at 78% -8%,rgba(148,47,255,.32),transparent 62%);background-size:48px 48px,48px 48px,auto;background-position:0 0,24px 24px,0 0;background-attachment:fixed}
 h1,h2,h3,.logo{font-family:'Pixelify Sans','Exo 2',sans-serif;font-style:normal;font-weight:600;letter-spacing:-.005em}

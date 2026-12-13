@@ -1,4 +1,4 @@
-/* XuroMarket – lädt /api/market und zeigt AH, Orders, Preise, Vermögen, Trades und RTP.
+/* SquizyyMarket – lädt /api/market und zeigt AH, Orders, Preise, Vermögen, Trades und RTP.
    Alle Texte werden per textContent eingefügt (kein innerHTML), damit Spielernamen/Item-Namen nie Code ausführen können. */
 const $ = (s, r = document) => r.querySelector(s);
 const nfI = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 0 });

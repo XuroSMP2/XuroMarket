@@ -1,6 +1,6 @@
-# XuroMarket
+# SquizyyMarket
 
-Markt-Website für XuroSMP: Auktionshaus, Orders, Durchschnittspreise, Vermögen, Handelsverlauf und RTP-Tracker.
+Markt-Website für SquizyySMP: Auktionshaus, Orders, Durchschnittspreise, Vermögen, Handelsverlauf und RTP-Tracker.
 
 | Seite | Inhalt |
 |---|---|
