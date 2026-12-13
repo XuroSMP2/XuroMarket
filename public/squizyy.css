@@ -1,0 +1,24 @@
+/* SquizyySMP-Look: Galaxie in Lila, Gold-Orbit, Chrom-Weiss wie im Logo */
+:root{--bg:#0d0418;--pn:#1d0a31;--pn2:#2e0f4f;--line:#d9a21e;--glow:177,75,255;--cy:#ffc83d;--gold:#ffc83d;--tx:#f7f0ff;--mu:#c8b0e6;--bd:#5a2a10;--link:#ffd36a;--coin:#ffc83d;--ice:#e9e1f7;--cobalt:#b14bff;--amy:#e06bff}
+body,.world body,body.world{background:
+ radial-gradient(1.2px 1.2px at 12% 18%,#ffe9a8,transparent 60%),radial-gradient(1px 1px at 64% 9%,#fff,transparent 60%),radial-gradient(1.4px 1.4px at 83% 31%,#ffd36a,transparent 60%),
+ radial-gradient(1px 1px at 27% 57%,#e6c9ff,transparent 60%),radial-gradient(1.2px 1.2px at 91% 72%,#fff,transparent 60%),radial-gradient(1px 1px at 8% 88%,#ffd36a,transparent 60%),radial-gradient(1px 1px at 47% 81%,#fff,transparent 60%),
+ radial-gradient(900px 560px at 78% -8%,rgba(150,40,255,.42),transparent 62%),
+ radial-gradient(700px 520px at -6% 28%,rgba(120,25,210,.34),transparent 60%),
+ radial-gradient(520px 360px at 55% 105%,rgba(255,190,50,.14),transparent 62%),#0d0418!important;background-attachment:fixed;background-size:340px 340px,340px 340px,340px 340px,340px 340px,340px 340px,340px 340px,340px 340px,auto,auto,auto,auto}
+header{border-bottom:2px solid transparent!important;border-image:linear-gradient(90deg,#7b2be0,#ffc83d,#b14bff) 1;background:rgba(13,4,24,.88)!important}
+.logo{font-size:0!important;gap:0!important;margin-right:20px}
+.logo:before{width:112px!important;height:36px!important;background:url(/logo.png) center/contain no-repeat!important;filter:drop-shadow(0 0 10px rgba(177,75,255,.7))!important}
+h1.mark,h1.t,h2,.world h1.mark{background:linear-gradient(180deg,#fff 0%,#efeaf8 42%,#b8afc9 100%);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 0 #d9a21e) drop-shadow(0 4px 0 #1a0826) drop-shadow(0 0 14px rgba(177,75,255,.45));text-shadow:none!important}
+h1.mark em,.world h1.mark em{background:linear-gradient(180deg,#f07bff,#8a2be2 70%,#5b19b8);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent}
+h1.mark .splash{-webkit-text-fill-color:#ffc83d;color:#ffc83d;background:none;filter:none}
+h2:before,h1.t:before{background:linear-gradient(180deg,#ffe28a,#d9a21e)!important;box-shadow:0 0 12px rgba(255,200,61,.7)!important}
+#bar{background:linear-gradient(90deg,#7b2be0,#ffc83d)!important}
+.btn,a.btn,button.btn{background:linear-gradient(180deg,#ffe28a,#e0a21c)!important;color:#2a1240!important;border:2px solid #fff3c4!important;box-shadow:0 5px 0 #8a5a0c,0 0 22px rgba(255,200,61,.35)!important;font-weight:800;text-shadow:none!important}
+.btn:hover,a.btn:hover{filter:brightness(1.08)}
+.btn2,.world .btn2{background:rgba(60,15,100,.7)!important;border:2px solid #d9a21e!important;box-shadow:0 5px 0 #23063a!important;color:#ffe9b0!important}
+.card,.panel,.tile,article,.box{border-color:rgba(217,162,30,.5)!important}
+.card:hover{box-shadow:0 0 22px rgba(255,200,61,.25),0 0 30px rgba(177,75,255,.3)!important}
+.layer{border-top:3px solid rgba(217,162,30,.4)!important}
+::selection{background:#ffc83d;color:#2a1240}
+button[data-ip],.hero button:not(.btn2),.world .hero button:not(.btn2),button.primary,.cta{background:linear-gradient(180deg,#ffe28a,#e0a21c)!important;color:#2a1240!important;border:2px solid #fff3c4!important;box-shadow:0 5px 0 #8a5a0c,0 0 22px rgba(255,200,61,.35)!important;font-weight:800}
